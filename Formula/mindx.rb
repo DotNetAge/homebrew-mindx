@@ -1,12 +1,12 @@
 # typed: false
 # frozen_string_literal: true
-# Template: DotNetAge/mindx/v2.6.56
+# Template: DotNetAge/mindx/v2.6.57
 # Placeholders (replaced by CI/release script):
 #   DotNetAge/mindx  → e.g. DotNetAge/mindx
-#   2.6.56      → e.g. 2.2.0
-#   v2.6.56          → e.g. v2.2.0
-#   661d485fef43c16e3dcae5a4cb3fdb150d7c4917be0c962cc280b9d4dde00eaa → SHA256 of darwin-amd64 tarball
-#   19725cd2e8a2d05d79d825fc67e38019990c5f5e11f625c22a52cabeab40fc12 → SHA256 of darwin-arm64 tarball
+#   2.6.57      → e.g. 2.2.0
+#   v2.6.57          → e.g. v2.2.0
+#   619080b97e656171f1b225ab16273ad3584766695c0323ada0e42ea712b334bb → SHA256 of darwin-amd64 tarball
+#   0d830557ddc1c5149fd9cf3dde15c2c06dd2a5a06c0ac3f5c844a7274280ee38 → SHA256 of darwin-arm64 tarball
 #
 # Tap repo: https://github.com/DotNetAge/homebrew-mindx
 
@@ -14,17 +14,17 @@ class Mindx < Formula
   desc "MindX - AI-native multi-agent conversation platform"
   homepage "https://github.com/DotNetAge/mindx"
   license "MIT"
-  version "2.6.56"
+  version "2.6.57"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/DotNetAge/mindx/releases/download/v2.6.56/mindx-2.6.56-darwin-amd64.tar.gz"
-      sha256 "661d485fef43c16e3dcae5a4cb3fdb150d7c4917be0c962cc280b9d4dde00eaa"
+      url "https://github.com/DotNetAge/mindx/releases/download/v2.6.57/mindx-2.6.57-darwin-amd64.tar.gz"
+      sha256 "619080b97e656171f1b225ab16273ad3584766695c0323ada0e42ea712b334bb"
     end
 
     if Hardware::CPU.arm?
-      url "https://github.com/DotNetAge/mindx/releases/download/v2.6.56/mindx-2.6.56-darwin-arm64.tar.gz"
-      sha256 "19725cd2e8a2d05d79d825fc67e38019990c5f5e11f625c22a52cabeab40fc12"
+      url "https://github.com/DotNetAge/mindx/releases/download/v2.6.57/mindx-2.6.57-darwin-arm64.tar.gz"
+      sha256 "0d830557ddc1c5149fd9cf3dde15c2c06dd2a5a06c0ac3f5c844a7274280ee38"
     end
   end
 
